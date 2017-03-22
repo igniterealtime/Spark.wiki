@@ -8,4 +8,4 @@ Basic documentation: http://www.igniterealtime.org/projects/spark/documentation.
 
 Working with Spark source (Maven) in Eclipse: http://htmlpreview.github.io/?https://github.com/igniterealtime/Spark/blob/388f3df37b80a023229df5b9575ec106207759b4/core/src/documentation/ide-eclipse-setup.html
 
-Working with Spark source (Maven) in Intelli: in progress..
+Working with Spark source (Maven) in IntelliJ: in progress..
